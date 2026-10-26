@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at ac8cbe9. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at 0e37b5b. Edit the repository file, not the wiki.
 
 # Roles
 
@@ -11,7 +11,7 @@ Four roles, and they describe how work gets done, not what the work is about.
 | `adversarial-reviewer` | standard | Assumes the change is wrong; every finding carries a reproduction |
 | `transcriber` | cheap | Copies a plan's code byte for byte and reports every deviation |
 
-The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/ac8cbe9addd2eb3e789aac8eccc8691496908fd0/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/ac8cbe9addd2eb3e789aac8eccc8691496908fd0/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/ac8cbe9addd2eb3e789aac8eccc8691496908fd0/roles/adversarial-reviewer.md) and [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/ac8cbe9addd2eb3e789aac8eccc8691496908fd0/roles/transcriber.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
+The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/0e37b5b2864399ed454d01a342f6bc7e8f948609/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/0e37b5b2864399ed454d01a342f6bc7e8f948609/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/0e37b5b2864399ed454d01a342f6bc7e8f948609/roles/adversarial-reviewer.md) and [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/0e37b5b2864399ed454d01a342f6bc7e8f948609/roles/transcriber.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
 
 ## Layout and generation
 
