@@ -1,8 +1,8 @@
-> Generated from docs/writing-a-brief.md at b538ff2. Edit the repository file, not the wiki.
+> Generated from docs/writing-a-brief.md at ac8cbe9. Edit the repository file, not the wiki.
 
 # Writing a brief
 
-Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b538ff24a38c3e3ca8ba2a8293d121efced66e4a/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
+Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/ac8cbe9addd2eb3e789aac8eccc8691496908fd0/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
 
 ## The fields
 
@@ -21,7 +21,7 @@ Every dispatch carries a brief, written from [templates/brief.md](https://github
 
 ## The lead
 
-The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b538ff24a38c3e3ca8ba2a8293d121efced66e4a/templates/lead.md), copied into the controller session's instructions. It dispatches the four roles, reads their reports and decides; it does not write the code the agents are briefed for.
+The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/ac8cbe9addd2eb3e789aac8eccc8691496908fd0/templates/lead.md), copied into the controller session's instructions. It dispatches the four roles, reads their reports and decides; it does not write the code the agents are briefed for.
 
 - Name the role by what the work is: a plan whose code is complete goes to the transcriber; everything else that changes files goes to the implementer; a finished task goes to the reviewer; a diff touching credentials, parsers, network, CI, permissions or anything the threat model ranks high also goes to the adversarial reviewer, after the reviewer, never instead of it.
 - Name packs by the domain the diff touches. A pack named in a brief is not proof it was loaded; read `PACKS LOADED`.

@@ -1,10 +1,14 @@
-> Generated from docs/relationship-to-safo-and-gyst.md at b538ff2. Edit the repository file, not the wiki.
+> Generated from docs/relationship-to-safo-and-gyst.md at ac8cbe9. Edit the repository file, not the wiki.
 
 # Relationship to SAFO and GYST
 
 ## Hooks are not here
 
 The routing hooks, the dispatch guard that checks a brief names a model and the session probe, are being built in [SAFO](https://github.com/ChiefGyk3D/scrum-around-and-find-out) as `safo hooks`. Prompts guide behavior and do not enforce it, so those belong with the project tooling and not with the personas. SAFO will install personas from this repository, pinned by commit. See [Policies](Policies).
+
+## Codex
+
+Codex is where the external adversarial reviews run today. The Codex adapter (see [Install](Install)) generates its custom agents and skills from the same roles, packs, policies and report header, so the reviewer there is the same persona. A SAFO hook that checks the `LOCAL-LLM:` line or the `MODEL:` line of a Codex report is a separate SAFO issue.
 
 ## GYST and CI
 
