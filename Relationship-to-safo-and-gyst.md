@@ -1,10 +1,10 @@
-> Generated from docs/relationship-to-safo-and-gyst.md at 1721d94. Edit the repository file, not the wiki.
+> Generated from docs/relationship-to-safo-and-gyst.md at dae3511. Edit the repository file, not the wiki.
 
 # Relationship to SAFO and GYST
 
 ## Hooks are not here
 
-The routing hooks, the dispatch guard that checks a brief names a model and the session probe, are being built in [SAFO](https://github.com/ChiefGyk3D/scrum-around-and-find-out) as `safo hooks`. Prompts guide behavior and do not enforce it, so those belong with the project tooling and not with the personas. SAFO will install personas from this repository, pinned by commit. See [Policies](Policies).
+The routing hooks, the dispatch guard that checks a brief names a model and the session probe, are being built in [SAFO](https://github.com/ChiefGyk3D/scrum-around-and-find-out) as `safo hooks`. Prompts guide behavior and do not enforce it, so those belong with the project tooling and not with the personas. SAFO does not install personas. Install them with this repository's own installer (see [Install](Install)), from a checkout pinned by commit, with the release tag as a comment. See [Policies](Policies).
 
 ## Codex
 
