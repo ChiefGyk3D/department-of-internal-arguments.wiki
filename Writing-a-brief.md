@@ -1,11 +1,12 @@
-> Generated from docs/writing-a-brief.md at a59c993. Edit the repository file, not the wiki.
+> Generated from docs/writing-a-brief.md at c56a34e. Edit the repository file, not the wiki.
 
 # Writing a brief
 
-Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/a59c993f862e6a440fca963f465c761cc195bbee/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
+Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c56a34eb5cd50762604b9a6b0cafc572f3f3156e/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
 
 ## The fields
 
+- `spend:`, on its own line at the start of a line, with one value: `none - free-only`, or `paid - approval in the human message at <time>, cap <n> USD`. The paid form names the human's own message and its time; a paid action has its own fresh, single-use approval that a sub-agent cannot inherit and that ends with the job (see [Policies](Policies)). A brief that needs a paid call and carries no such approval says `none - free-only`, and the agent makes no paid call. The validator checks the template's line; the cap is counted in code, not by the agent.
 - Task and owner; outcome and who uses it; scope and non-goals.
 - Acceptance criteria, with observable examples.
 - Base commit, worktree (absolute path) and permitted files.
@@ -21,7 +22,7 @@ Every dispatch carries a brief, written from [templates/brief.md](https://github
 
 ## The lead
 
-The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/a59c993f862e6a440fca963f465c761cc195bbee/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the four roles, reads their reports and decides; it does not write the code the agents are briefed for.
+The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c56a34eb5cd50762604b9a6b0cafc572f3f3156e/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the four roles, reads their reports and decides; it does not write the code the agents are briefed for.
 
 The orchestrator rules in it, with the reason for each (the template keeps them short because it is injected into a session):
 
@@ -32,6 +33,9 @@ The orchestrator rules in it, with the reason for each (the template keeps them 
 - Done. "Done" means observed through the path the user will use, in this turn: the real command, the public address, the merge target's run. A state read has a time; the human's newer report outranks it. A destructive step gets a fresh read of the target, a script that stops at the first error, and a read-back.
 - Tracking. An issue and a board card exist before work starts, and every brief carries an `issue: owner/repo#N` line. Move the card in the same response as the dispatch, pull request, merge or block.
 - Working directory. A worktree agent starts wherever the session's shell is. Run `cd <the issue's repository>` in the same command as the dispatch, or the agent lands in the wrong repository.
+- Merge and release. Merge only through the tested watcher, pinned to the head SHA, with `CI green` required and every check finished; check the PR is still open before pushing to it; every PR links its issue. A hand-rolled loop can merge on a stale or partial result.
+- Paid actions and data class. Each paid action has its own fresh, single-use approval from the human, shown after a quota and cost line and recorded in the brief's `spend:` line; caps are counted in code and a 429 ends the job. An unpaid tier may train on prompts and let humans read them, so it gets public material only; security and adversarial work goes only to the cyber-access tiers.
+- The researcher role is planned and not built (design review on issue #65); the lead does not dispatch it.
 - Never: use an approval token meant for the human (from a hook, gate or prompt) unless the human's own message supplies it, quoted with its time; write an unfixed weakness into a public issue, pull request or comment; re-suggest an option the human rejected.
 
 - Name the role by what the work is: a plan whose code is complete goes to the transcriber; everything else that changes files goes to the implementer; a finished task goes to the reviewer; a diff touching credentials, parsers, network, CI, permissions or anything the threat model ranks high also goes to the adversarial reviewer, after the reviewer, never instead of it.

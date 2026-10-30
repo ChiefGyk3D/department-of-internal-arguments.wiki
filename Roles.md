@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at a59c993. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at c56a34e. Edit the repository file, not the wiki.
 
 # Roles
 
@@ -11,7 +11,7 @@ Four roles, and they describe how work gets done, not what the work is about.
 | `adversarial-reviewer` | standard | Assumes the change is wrong; every finding carries a reproduction |
 | `transcriber` | cheap | Copies a plan's code byte for byte and reports every deviation |
 
-The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/a59c993f862e6a440fca963f465c761cc195bbee/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/a59c993f862e6a440fca963f465c761cc195bbee/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/a59c993f862e6a440fca963f465c761cc195bbee/roles/adversarial-reviewer.md) and [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/a59c993f862e6a440fca963f465c761cc195bbee/roles/transcriber.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
+The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c56a34eb5cd50762604b9a6b0cafc572f3f3156e/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c56a34eb5cd50762604b9a6b0cafc572f3f3156e/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c56a34eb5cd50762604b9a6b0cafc572f3f3156e/roles/adversarial-reviewer.md) and [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c56a34eb5cd50762604b9a6b0cafc572f3f3156e/roles/transcriber.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
 
 ## Layout and generation
 
@@ -36,4 +36,4 @@ Everything under `.claude/`, `.github/agents/`, `.codex/agents/` and `.agents/sk
 
 A role's `tier` becomes an explicit model on Claude Code, pinned to an exact model id in `scripts/lib.py` rather than a floating alias (`standard` is the current Sonnet, `cheap` is the current Haiku); bumping a pin is a CHANGELOG entry. Its `tools` are capabilities (`read`, `search`, `edit`, `shell`, `skills`) that the generator maps to each host's own tool names. Copilot custom agents do not take a model from the file, so the human picks it and records it in the brief. Codex custom agents could take a model, but the generator does not map tiers to OpenAI models (not verifiable here): the agent inherits the parent's model and reasoning effort and the report names the model the session reports.
 
-Codex cannot honor every capability. It has no per-tool allow list, and a custom agent inherits the parent's sandbox, so a role without `edit` (the two reviewers) is told not to edit but is not prevented; a role without `skills` (the transcriber) is told not to load packs; the rule that a role never dispatches agents is an instruction only. Each generated Codex agent states this in its own "Codex capability notes" section. Whether a read-only researcher or planner role belongs here is not decided by this adapter; it waits for the Codex research input in issue 20.
+Codex cannot honor every capability. It has no per-tool allow list, and a custom agent inherits the parent's sandbox, so a role without `edit` (the two reviewers) is told not to edit but is not prevented; a role without `skills` (the transcriber) is told not to load packs; the rule that a role never dispatches agents is an instruction only. Each generated Codex agent states this in its own "Codex capability notes" section. Whether a read-only researcher or planner role belongs here is not decided by this adapter; the issue that waited on the Codex research input (#20) is closed, and a provider-neutral `researcher` role is planned but not built (see the design review on issue #65).
