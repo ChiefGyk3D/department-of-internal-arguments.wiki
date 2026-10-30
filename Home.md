@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 828b233. Edit the repository file, not the wiki.
+> Generated from docs/home.md at f615284. Edit the repository file, not the wiki.
 
 # Department of Internal Arguments
 
@@ -8,9 +8,9 @@ Release 0.4.0. Apache-2.0.
 
 ## Read in this order
 
-1. [What and why](What-and-why): why six roles and nine packs, not a dozen personas.
+1. [What and why](What-and-why): why seven roles and nine packs, not a dozen personas.
 2. [Install](Install): project and user layouts, preview then apply, `--update`, and why you never symlink.
-3. [Roles](Roles): the six roles, how they are generated, and what a tier means.
+3. [Roles](Roles): the seven roles, how they are generated, and what a tier means.
 4. [Packs](Packs): the nine domain packs and when to name one.
 5. [Policies](Policies): the four policies every generated agent carries.
 6. [Writing a brief](Writing-a-brief): the brief template and the lead's checklist.
@@ -20,8 +20,8 @@ Release 0.4.0. Apache-2.0.
 
 ## Privacy
 
-Public repo, so the validator greps the whole tree, `docs/` included, for IP addresses, home paths, machine-specific tool names and port numbers, and fails on a hit. Examples use placeholders: `N0CALL`, `N0TST`, `FN31pr`, `host`, `http://localhost:11434`. Raw transcripts, caption files and exported social posts are gitignored and the validator rejects them if they show up. See [SECURITY.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/SECURITY.md) for reporting.
+Public repo, so the validator greps the whole tree, `docs/` included, for IP addresses, home paths, machine-specific tool names and port numbers, and fails on a hit. Examples use placeholders: `N0CALL`, `N0TST`, `FN31pr`, `host`, `http://localhost:11434`. Raw transcripts, caption files and exported social posts are gitignored and the validator rejects them if they show up. See [SECURITY.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f615284ac640f9fd02603fc7e0e8b34f85edf384/SECURITY.md) for reporting.
 
 ## License
 
-Apache-2.0, © ChiefGyk3D (see [LICENSE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/LICENSE) and [NOTICE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/NOTICE)). The starter this grew from was also mine and was MIT licensed; the whole of it is relicensed here.
+Apache-2.0, © ChiefGyk3D (see [LICENSE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f615284ac640f9fd02603fc7e0e8b34f85edf384/LICENSE) and [NOTICE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f615284ac640f9fd02603fc7e0e8b34f85edf384/NOTICE)). The starter this grew from was also mine and was MIT licensed; the whole of it is relicensed here.

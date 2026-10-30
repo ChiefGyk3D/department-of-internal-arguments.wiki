@@ -1,8 +1,8 @@
-> Generated from docs/writing-a-brief.md at 828b233. Edit the repository file, not the wiki.
+> Generated from docs/writing-a-brief.md at f615284. Edit the repository file, not the wiki.
 
 # Writing a brief
 
-Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
+Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f615284ac640f9fd02603fc7e0e8b34f85edf384/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
 
 ## The fields
 
@@ -13,7 +13,7 @@ role: reviewer
 model: sonnet
 ```
 
-- `role` is one role name from the export's `roles` (`adversarial-reviewer`, `cloud-engineer`, `implementer`, `researcher`, `reviewer` or `transcriber`), never the list.
+- `role` is one role name from the export's `roles` (`adversarial-reviewer`, `cloud-engineer`, `devops-engineer`, `implementer`, `researcher`, `reviewer` or `transcriber`), never the list.
 - `model` is the alias or exact id the lead passed to the dispatch; on a host that takes no model it is the exact id the human picked. The old prose line (next list) keeps the reasons.
 - A brief with a missing, duplicated, empty or ambiguous line (a `|` or a comma, a key indented or inside a code fence, a CRLF or zero-width character) is incomplete. `scripts/validate.py` enforces this on the template, with the values checked against `export/model-pins.json` (which names the keys in `brief_keys`); a reader such as SAFO's compare mode treats the same shapes as UNKNOWN. The lines show that the brief and a report agree, not that the model ran.
 
@@ -33,7 +33,7 @@ model: sonnet
 
 ## The lead
 
-The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
+The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f615284ac640f9fd02603fc7e0e8b34f85edf384/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
 
 The orchestrator rules in it, with the reason for each (the template keeps them short because it is injected into a session):
 
