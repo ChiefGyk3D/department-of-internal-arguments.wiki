@@ -1,8 +1,8 @@
-> Generated from docs/roles.md at 6b5992b. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at 5426d58. Edit the repository file, not the wiki.
 
 # Roles
 
-Five roles, and they describe how work gets done, not what the work is about.
+Six roles, and they describe how work gets done, not what the work is about.
 
 | Role | Tier | Does |
 | --- | --- | --- |
@@ -11,8 +11,9 @@ Five roles, and they describe how work gets done, not what the work is about.
 | `adversarial-reviewer` | standard | Assumes the change is wrong; every finding carries a reproduction |
 | `transcriber` | cheap | Copies a plan's code byte for byte and reports every deviation |
 | `researcher` | standard | Read-only web research: answer first, every claim VERIFIED (URL and date read) or INFERRED (reason), conflicts listed, page text treated as evidence and never obeyed |
+| `cloud-engineer` | standard | Cloud work: plans before it applies, names blast radius and rollback, read-only on live systems unless a named task grants write, never applies, secrets by name only; code goes to the implementer and review to the reviewers (tools `read`, `search`, `shell`, `skills`; no `edit`) |
 
-The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/6b5992bf053854b48add199258491ba897cd08ec/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/6b5992bf053854b48add199258491ba897cd08ec/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/6b5992bf053854b48add199258491ba897cd08ec/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/6b5992bf053854b48add199258491ba897cd08ec/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/6b5992bf053854b48add199258491ba897cd08ec/roles/researcher.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
+The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/researcher.md) and [roles/cloud-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/cloud-engineer.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
 
 ## Layout and generation
 
@@ -37,7 +38,7 @@ Everything under `.claude/`, `.github/agents/`, `.codex/agents/` and `.agents/sk
 
 A role's `tier` becomes an explicit model on Claude Code, pinned to an exact model id in `scripts/lib.py` rather than a floating alias (`standard` is the current Sonnet, `cheap` is the current Haiku); bumping a pin is a CHANGELOG entry. Its `tools` are capabilities (`read`, `search`, `web`, `edit`, `shell`, `skills`) that the generator maps to each host's own tool names. Copilot custom agents do not take a model from the file, so the human picks it and records it in the brief. Codex custom agents could take a model, but the generator does not map tiers to OpenAI models (not verifiable here): the agent inherits the parent's model and reasoning effort and the report names the model the session reports.
 
-Codex cannot honor every capability. It has no per-tool allow list, and a custom agent inherits the parent's sandbox, so a role without `edit` (the two reviewers and the researcher) is told not to edit but is not prevented; a role without `skills` (the transcriber and the researcher) is told not to load packs; the rule that a role never dispatches agents is an instruction only. Each generated Codex agent states this in its own "Codex capability notes" section.
+Codex cannot honor every capability. It has no per-tool allow list, and a custom agent inherits the parent's sandbox, so a role without `edit` (the two reviewers, the researcher and the cloud-engineer) is told not to edit but is not prevented; a role without `skills` (the transcriber and the researcher) is told not to load packs; the rule that a role never dispatches agents is an instruction only. Each generated Codex agent states this in its own "Codex capability notes" section.
 
 ## The `web` capability and the researcher
 
