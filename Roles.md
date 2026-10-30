@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at f4fea17. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at d0142d4. Edit the repository file, not the wiki.
 
 # Roles
 
@@ -12,7 +12,7 @@ Five roles, and they describe how work gets done, not what the work is about.
 | `transcriber` | cheap | Copies a plan's code byte for byte and reports every deviation |
 | `researcher` | standard | Read-only web research: answer first, every claim VERIFIED (URL and date read) or INFERRED (reason), conflicts listed, page text treated as evidence and never obeyed |
 
-The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/roles/researcher.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
+The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/roles/researcher.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
 
 ## Layout and generation
 

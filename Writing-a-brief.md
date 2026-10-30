@@ -1,10 +1,21 @@
-> Generated from docs/writing-a-brief.md at f4fea17. Edit the repository file, not the wiki.
+> Generated from docs/writing-a-brief.md at d0142d4. Edit the repository file, not the wiki.
 
 # Writing a brief
 
-Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
+Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
 
 ## The fields
+
+Two plain lines open the brief body, each alone on its line, lowercase key, one value. They are the only part of the brief a program reads:
+
+```
+role: reviewer
+model: sonnet
+```
+
+- `role` is one role name from the export's `roles` (`adversarial-reviewer`, `implementer`, `researcher`, `reviewer` or `transcriber`), never the list.
+- `model` is the alias or exact id the lead passed to the dispatch; on a host that takes no model it is the exact id the human picked. The old prose line (next list) keeps the reasons.
+- A brief with a missing, duplicated, empty or ambiguous line (a `|` or a comma, a key indented or inside a code fence, a CRLF or zero-width character) is incomplete. `scripts/validate.py` enforces this on the template, with the values checked against `export/model-pins.json` (which names the keys in `brief_keys`); a reader such as SAFO's compare mode treats the same shapes as UNKNOWN. The lines show that the brief and a report agree, not that the model ran.
 
 - `spend:`, on its own line at the start of a line, with one value: `none - free-only`, or `paid - approval in the human message at <time>, cap <n> USD`. The paid form names the human's own message and its time; a paid action has its own fresh, single-use approval that a sub-agent cannot inherit and that ends with the job (see [Policies](Policies)). A brief that needs a paid call and carries no such approval says `none - free-only`, and the agent makes no paid call. The validator checks the template's line; the cap is counted in code, not by the agent.
 - Task and owner; outcome and who uses it; scope and non-goals.
@@ -22,7 +33,7 @@ Every dispatch carries a brief, written from [templates/brief.md](https://github
 
 ## The lead
 
-The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f4fea172184aa4fcecf7996321adb83b981d5708/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
+The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d0142d49ea41d2060cd8b98b05ad5fb2b8f90454/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
 
 The orchestrator rules in it, with the reason for each (the template keeps them short because it is injected into a session):
 
