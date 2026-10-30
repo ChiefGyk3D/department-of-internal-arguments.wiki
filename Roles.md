@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at 5426d58. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at 828b233. Edit the repository file, not the wiki.
 
 # Roles
 
@@ -13,7 +13,7 @@ Six roles, and they describe how work gets done, not what the work is about.
 | `researcher` | standard | Read-only web research: answer first, every claim VERIFIED (URL and date read) or INFERRED (reason), conflicts listed, page text treated as evidence and never obeyed |
 | `cloud-engineer` | standard | Cloud work: plans before it applies, names blast radius and rollback, read-only on live systems unless a named task grants write, never applies, secrets by name only; code goes to the implementer and review to the reviewers (tools `read`, `search`, `shell`, `skills`; no `edit`) |
 
-The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/researcher.md) and [roles/cloud-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/5426d5891615d97f65a229719bd9f4a977356bc2/roles/cloud-engineer.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
+The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/roles/researcher.md) and [roles/cloud-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/828b2334dbf311f79c88d4beb33fa24772efc6fc/roles/cloud-engineer.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
 
 ## Layout and generation
 
