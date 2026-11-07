@@ -1,4 +1,4 @@
-> Generated from docs/overlay-and-ownership.md at 8f1383c. Edit the repository file, not the wiki.
+> Generated from docs/overlay-and-ownership.md at 9a5826b. Edit the repository file, not the wiki.
 
 # Overlay and ownership
 
@@ -27,6 +27,31 @@ An overlay `roles/reviewer.md` (or `packs/threat-model/PACK.md`) does not replac
 **Trust model.** An overlay is fully trusted policy authority over model behavior. It is the maintainer's own private input, and the model reads it as instruction. The append-only rules and the validators prevent accidental structural damage (a stray heading, a comment that swallows a public rule, a changed tool list). They do not stop a hostile overlay: an addition can say to ignore every instruction above it, and no check here reads meaning. Anyone who is not trusted with the persona's behavior must not be able to write to an overlay directory, to its parent directories, or to the checkout or sync job that fills it; a person or process that can write there can change what the model is told to do. Overlay packs and overlay additions are unreviewed unless you review them, and the install preview (source and sha256 of each file) is where you do that.
 
 **What remains:** prose in the additions can still ask for something at odds with the public rules. The public rules come first and the section is labeled as an extension, but a model may weigh both, so read the overlay before installing it. For stronger separation use a distinct persona name, which is then a whole persona held to the usual rules.
+
+## Media team facts file
+
+The media packs (`media-dispatch`, `safe-live`, `clip-desk`, `stage-crew`, `front-door`) hold no real handle, domain, schedule, gear model or tool name. Those live in a private overlay pack outside this repository (a new name such as `media-facts`, held to the usual pack rules, including a `## How to verify` section), and the brief names that pack next to the public ones. This repository does not create or fill it. The shape the packs expect, with placeholders:
+
+```
+## Capacity
+- hours_per_week: <number>
+## Schedule (one source; IANA timezone name)
+- <weekday> <HH:MM> <timezone> <duration> <platform list>
+## Platforms (rank, mode hand|auto, partner yes|no, handle, URL)
+- 1 hand yes @example example.test
+## Alert paths (destination -> service)
+- <destination> -> <service>
+## Tools and gear by role
+- capture: <role only, model in the overlay>
+## Owner decisions with dates
+- live_captions: undecided | <choice> <date>
+- stream_delay_seconds: <number>
+- scope_line: <fixed wording>
+## Lists
+- technical names, banned phrases, names that must not appear (file paths)
+```
+
+Where two or more platforms are marked `partner yes`, the `front-door` partner parity rule applies. Contract terms are never written in the file; only which platforms are partnered. The overlay is private by definition and is not swept; read it before installing, as above.
 
 ## File modes
 
