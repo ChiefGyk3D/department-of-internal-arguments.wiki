@@ -1,4 +1,4 @@
-> Generated from docs/install.md at f615284. Edit the repository file, not the wiki.
+> Generated from docs/install.md at 8f1383c. Edit the repository file, not the wiki.
 
 # Install
 
