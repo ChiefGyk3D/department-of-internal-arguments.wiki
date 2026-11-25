@@ -1,4 +1,4 @@
-> Generated from docs/relationship-to-safo-and-gyst.md at b95519e. Edit the repository file, not the wiki.
+> Generated from docs/relationship-to-safo-and-gyst.md at 00921bb. Edit the repository file, not the wiki.
 
 # Relationship to SAFO and GYST
 

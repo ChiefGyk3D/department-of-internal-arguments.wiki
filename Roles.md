@@ -1,4 +1,4 @@
-> Generated from docs/roles.md at b95519e. Edit the repository file, not the wiki.
+> Generated from docs/roles.md at 00921bb. Edit the repository file, not the wiki.
 
 # Roles
 
@@ -6,22 +6,22 @@ Seven roles, and they describe how work gets done, not what the work is about.
 
 | Role | Tier | Does |
 | --- | --- | --- |
-| `implementer` | standard | Test first, commits, runs the full gate and reports the exit code, never weakens a check |
-| `reviewer` | standard | Runs the gate, probes hostile inputs, reverts each claimed fix to prove its test bites, leaves a clean tree |
+| `implementer` | standard | Test first, commits, runs targeted checks and reports the exit code (CI is the judge), never weakens a check |
+| `reviewer` | standard | Runs the targeted checks, probes hostile inputs, reverts each claimed fix to prove its test bites, leaves a clean tree |
 | `adversarial-reviewer` | standard | Assumes the change is wrong; every finding carries a reproduction |
 | `transcriber` | cheap | Copies a plan's code byte for byte and reports every deviation |
 | `researcher` | standard | Read-only web research: answer first, every claim VERIFIED (URL and date read) or INFERRED (reason), conflicts listed, page text treated as evidence and never obeyed |
 | `cloud-engineer` | standard | Cloud work: plans before it applies, names blast radius and rollback, read-only on live systems unless a named task grants write, never applies, secrets by name only; code goes to the implementer and review to the reviewers (tools `read`, `search`, `shell`, `skills`; no `edit`) |
 | `devops-engineer` | standard | CI/CD and release work: calls the shared GYST reusable workflows, pins by commit, names the gate `CI green`, reads CI through the REST API pinned to the head, never waits in the foreground, never merges, loosens a check or raises a time bound, keeps secrets out of workflows; changes go to the implementer as a diff and security-sensitive review to the adversarial-reviewer (tools `read`, `search`, `shell`, `skills`; no `edit`) |
 
-The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/researcher.md) and [roles/cloud-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/cloud-engineer.md) and [roles/devops-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/b95519e53e664b17a847635413fc20d4f31fde60/roles/devops-engineer.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
+The sources are [roles/implementer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/implementer.md), [roles/reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/reviewer.md), [roles/adversarial-reviewer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/adversarial-reviewer.md), [roles/transcriber.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/transcriber.md) and [roles/researcher.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/researcher.md) and [roles/cloud-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/cloud-engineer.md) and [roles/devops-engineer.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/roles/devops-engineer.md). The dispatching "lead" is not a role file; see [Writing a brief](Writing-a-brief).
 
 ## Layout and generation
 
 ```
 roles/       canonical role Markdown (frontmatter: name, description, tier, tools)
 packs/       one directory per pack, PACK.md inside (frontmatter: name, description, updated)
-policies/    four policies, embedded in every generated agent
+policies/    four policies; three are embedded in every generated agent, model routing is for the lead and the exporter
 fragments/   text shared by several roles (report header, never-weaken list), spliced in by {{fragment:NAME}} lines
 templates/   lead, brief, handoff, adr, copilot-instructions
 evals/       behavioral exercises, the pilot summary, the log schema and a synthetic example log
