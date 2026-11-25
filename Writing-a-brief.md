@@ -1,8 +1,8 @@
-> Generated from docs/writing-a-brief.md at 00921bb. Edit the repository file, not the wiki.
+> Generated from docs/writing-a-brief.md at c20a9bd. Edit the repository file, not the wiki.
 
 # Writing a brief
 
-Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
+Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c20a9bdee5da039f74fa0267759de1bec03dc6a2/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
 
 ## The fields
 
@@ -22,7 +22,7 @@ model: sonnet
 - Task and owner; outcome and who uses it; scope and non-goals.
 - Acceptance criteria, with observable examples.
 - Base commit, worktree (absolute path) and permitted files.
-- Role agent and model: one of the seven roles (reviewer, adversarial-reviewer, implementer, transcriber, cloud-engineer, devops-engineer or researcher); tier standard (cheap only for mechanical work whose code is already written). On Claude Code the model is pinned by the role's tier; on every other host name the exact model id. Never inherit. The most capable tier needs the human's recorded OK.
+- Role agent and model: one of the ten roles (reviewer, adversarial-reviewer, implementer, transcriber, cloud-engineer, devops-engineer, researcher, or the pilot roles analyst, assessor or planner); tier standard (cheap only for mechanical work whose code is already written). On Claude Code the model is pinned by the role's tier; on every other host name the exact model id. Never inherit. The most capable tier needs the human's recorded OK.
 - Fix round number and prior findings. A third round on the same finding class is not dispatched; the lead escalates instead.
 - Domain packs to load (see [Packs](Packs)), or none. The report must say which it loaded.
 - Local model step for text-only drafts, or `n/a` with a reason.
@@ -34,7 +34,7 @@ model: sonnet
 
 ## The lead
 
-The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/00921bb137ab650c9f64665d2cdbb7d98fdaa51d/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
+The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/c20a9bdee5da039f74fa0267759de1bec03dc6a2/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
 
 The orchestrator rules in it, with the reason for each (the template keeps them short because it is injected into a session):
 
