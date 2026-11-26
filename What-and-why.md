@@ -1,14 +1,14 @@
-> Generated from docs/what-and-why.md at 93a8d9a. Edit the repository file, not the wiki.
+> Generated from docs/what-and-why.md at 81c00ca. Edit the repository file, not the wiki.
 
 # What and why
 
 I started from a ChatGPT-made starter with twelve personas (chief of staff, QA, security architect, and so on). Some of it was good machinery and I kept that: the installer, the policies, the behavioral exercises. But I was already running a smaller design that I had measured, three process roles plus domain packs chosen per dispatch, and twelve personas change too many variables at once to ever tell which one helped. If a review gets better, I want to know whether it was the role, the pack, or the model, and I cannot know that when the persona list is the thing that changed.
 
-So there are ten roles, and they describe how work gets done, not what the work is about (see [Roles](Roles)). And twenty-five packs, which are the domain knowledge you name in a brief when the task needs it (see [Packs](Packs)).
+So there are ten roles, and they describe how work gets done, not what the work is about (see [Roles](Roles)). And thirty packs, which are the domain knowledge you name in a brief when the task needs it (see [Packs](Packs)).
 
 ## The fifth persona
 
-The sixth persona is the one dispatching the other five. It is not an agent file, because an agent that can dispatch agents is exactly what the validator forbids; it is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/93a8d9ac74b74513255ec74dce4042a825d50935/templates/lead.md), installed into the controller session's instructions (`install.py --lead`; nothing loads it by itself). It says how to brief, how to read a report, when the adversarial pass is mandatory, when to stop a fix loop, and that pushes and approvals never happen below it. See [Writing a brief](Writing-a-brief).
+The sixth persona is the one dispatching the other five. It is not an agent file, because an agent that can dispatch agents is exactly what the validator forbids; it is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/81c00caa921f574f0850299150437738720e68f4/templates/lead.md), installed into the controller session's instructions (`install.py --lead`; nothing loads it by itself). It says how to brief, how to read a report, when the adversarial pass is mandatory, when to stop a fix loop, and that pushes and approvals never happen below it. See [Writing a brief](Writing-a-brief).
 
 ## One report header, one severity scale
 
@@ -20,11 +20,13 @@ Organizations need more than code generation. Security operations must detect an
 
 Roles define who does the work and what boundaries apply. An analyst reads, measures, and runs approved commands in a scratch area. An assessor checks work against a control or standard and reports the evidence. A planner turns a goal into an actionable plan. Packs provide the working guidance for a specific function, while `org-dispatch` selects no more than three relevant packs for the task.
 
+Organizations need more than coding work. Marketing and advertising also require records, evidence, and review. You cannot disclose what nobody recorded, and every privacy claim must be tested against the code. These pilot packs define working practices and measurement targets, not proven results or legal advice. A human or counsel decides which rules apply.
+
 These roles and packs are pilots. Each starts with a predicted effect and measurement targets. Results are reviewed before the role or pack is trusted for broader use.
 
 ## What I did not keep
 
-Three more things from that starter I did not keep, and the reasons are measured or at least argued in [the pilot notes](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/93a8d9ac74b74513255ec74dce4042a825d50935/evals/pilot-2026-10.md):
+Three more things from that starter I did not keep, and the reasons are measured or at least argued in [the pilot notes](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/81c00caa921f574f0850299150437738720e68f4/evals/pilot-2026-10.md):
 
 - `model: inherit`: an inherited model can quietly become the expensive one, so every agent names its model.
 - Reviewers with no shell: a reviewer that cannot run the checks or revert a fix cannot prove the fix bites.
