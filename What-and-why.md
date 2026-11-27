@@ -1,4 +1,4 @@
-> Generated from docs/what-and-why.md at eb5fd16. Edit the repository file, not the wiki.
+> Generated from docs/what-and-why.md at f620d9d. Edit the repository file, not the wiki.
 
 # What and why
 
@@ -8,7 +8,7 @@ So there are twelve roles, and they describe how work gets done, not what the wo
 
 ## The fifth persona
 
-The sixth persona is the one dispatching the other five. It is not an agent file, because an agent that can dispatch agents is exactly what the validator forbids; it is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/templates/lead.md), installed into the controller session's instructions (`install.py --lead`; nothing loads it by itself). It says how to brief, how to read a report, when the adversarial pass is mandatory, when to stop a fix loop, and that pushes and approvals never happen below it. See [Writing a brief](Writing-a-brief).
+The sixth persona is the one dispatching the other five. It is not an agent file, because an agent that can dispatch agents is exactly what the validator forbids; it is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f620d9d651e86dbf47297f394702c40fb5815ba7/templates/lead.md), installed into the controller session's instructions (`install.py --lead`; nothing loads it by itself). It says how to brief, how to read a report, when the adversarial pass is mandatory, when to stop a fix loop, and that pushes and approvals never happen below it. See [Writing a brief](Writing-a-brief).
 
 ## One report header, one severity scale
 
@@ -26,7 +26,7 @@ These roles and packs are pilots. Each starts with a predicted effect and measur
 
 ## What I did not keep
 
-Three more things from that starter I did not keep, and the reasons are measured or at least argued in [the pilot notes](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/evals/pilot-2026-10.md):
+Three more things from that starter I did not keep, and the reasons are measured or at least argued in [the pilot notes](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/f620d9d651e86dbf47297f394702c40fb5815ba7/evals/pilot-2026-10.md):
 
 - `model: inherit`: an inherited model can quietly become the expensive one, so every agent names its model.
 - Reviewers with no shell: a reviewer that cannot run the checks or revert a fix cannot prove the fix bites.
