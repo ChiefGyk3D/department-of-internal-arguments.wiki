@@ -1,4 +1,4 @@
-> Generated from docs/home.md at d27bf62. Edit the repository file, not the wiki.
+> Generated from docs/home.md at eb5fd16. Edit the repository file, not the wiki.
 
 # Department of Internal Arguments
 
@@ -20,8 +20,8 @@ Release 0.4.0. Apache-2.0.
 
 ## Privacy
 
-Public repo, so the validator greps the whole tree, `docs/` included, for IP addresses, home paths, machine-specific tool names and port numbers, and fails on a hit. Examples use placeholders: `N0CALL`, `N0TST`, `FN31pr`, `host`, `http://localhost:11434`. Raw transcripts, caption files and exported social posts are gitignored and the validator rejects them if they show up. See [SECURITY.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d27bf629ab52dd6cd48f787c8025930eca8c09e1/SECURITY.md) for reporting.
+Public repo, so the validator greps the whole tree, `docs/` included, for IP addresses, home paths, machine-specific tool names and port numbers, and fails on a hit. Examples use placeholders: `N0CALL`, `N0TST`, `FN31pr`, `host`, `http://localhost:11434`. Raw transcripts, caption files and exported social posts are gitignored and the validator rejects them if they show up. See [SECURITY.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/SECURITY.md) for reporting.
 
 ## License
 
-Apache-2.0, © ChiefGyk3D (see [LICENSE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d27bf629ab52dd6cd48f787c8025930eca8c09e1/LICENSE) and [NOTICE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d27bf629ab52dd6cd48f787c8025930eca8c09e1/NOTICE)). The starter this grew from was also mine and was MIT licensed; the whole of it is relicensed here.
+Apache-2.0, © ChiefGyk3D (see [LICENSE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/LICENSE) and [NOTICE](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/NOTICE)). The starter this grew from was also mine and was MIT licensed; the whole of it is relicensed here.

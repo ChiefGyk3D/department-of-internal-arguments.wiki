@@ -1,8 +1,8 @@
-> Generated from docs/writing-a-brief.md at d27bf62. Edit the repository file, not the wiki.
+> Generated from docs/writing-a-brief.md at eb5fd16. Edit the repository file, not the wiki.
 
 # Writing a brief
 
-Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d27bf629ab52dd6cd48f787c8025930eca8c09e1/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
+Every dispatch carries a brief, written from [templates/brief.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/templates/brief.md). Every field is filled or says `n/a - <reason>`. A brief with an empty gate command, model, or worktree is not ready.
 
 ## The fields
 
@@ -34,7 +34,7 @@ model: sonnet
 
 ## The lead
 
-The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/d27bf629ab52dd6cd48f787c8025930eca8c09e1/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
+The lead is [templates/lead.md](https://github.com/ChiefGyk3D/department-of-internal-arguments/blob/eb5fd16642b03e211891a6b472c4032bf30c508c/templates/lead.md), installed into the controller session's instructions (`install.py --lead CLAUDE.md`; see [Install](Install), including how to check that the session loaded it). It dispatches the five roles, reads their reports and decides; it does not write the code the agents are briefed for.
 
 The orchestrator rules in it, with the reason for each (the template keeps them short because it is injected into a session):
 
